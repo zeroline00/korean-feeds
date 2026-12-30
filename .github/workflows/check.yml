@@ -1,0 +1,28 @@
+name: Check feeds
+on:
+  schedule:
+    - cron: "17 21 * * *"   # 06:17 KST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: check-feeds
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - run: uv run --no-dev check.py
+      - name: Commit changes
+        run: |
+          git add status.json feeds.opml README.md README.en.md
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update feed status"
+          git push

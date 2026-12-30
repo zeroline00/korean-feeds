@@ -1,0 +1,19 @@
+[project]
+name = "korean-feeds"
+version = "0.1.0"
+description = "A list of Korean RSS/Atom feeds, checked every day."
+readme = "README.md"
+license = "MIT AND CC0-1.0"
+requires-python = ">=3.12"
+authors = [{ name = "zeroline00" }]
+dependencies = ["feedparser>=6", "pyyaml>=6", "requests>=2.31"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

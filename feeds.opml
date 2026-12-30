@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head><title>korean-feeds</title></head>
+  <body>
+    <outline text="기술" title="기술">
+      <outline type="rss" text="GeekNews" title="GeekNews" xmlUrl="https://news.hada.io/rss/news" htmlUrl="https://news.hada.io"/>
+      <outline type="rss" text="요즘IT" title="요즘IT" xmlUrl="https://yozm.wishket.com/magazine/feed/" htmlUrl="https://yozm.wishket.com/magazine/"/>
+      <outline type="rss" text="우아한형제들" title="우아한형제들" xmlUrl="https://techblog.woowahan.com/feed/" htmlUrl="https://techblog.woowahan.com"/>
+      <outline type="rss" text="토스" title="토스" xmlUrl="https://toss.tech/rss.xml" htmlUrl="https://toss.tech"/>
+      <outline type="rss" text="네이버 D2" title="네이버 D2" xmlUrl="https://d2.naver.com/d2.atom" htmlUrl="https://d2.naver.com"/>
+      <outline type="rss" text="카카오" title="카카오" xmlUrl="https://tech.kakao.com/feed/" htmlUrl="https://tech.kakao.com"/>
+      <outline type="rss" text="카카오페이" title="카카오페이" xmlUrl="https://tech.kakaopay.com/rss" htmlUrl="https://tech.kakaopay.com"/>
+      <outline type="rss" text="카카오뱅크" title="카카오뱅크" xmlUrl="https://tech.kakaobank.com/index.xml" htmlUrl="https://tech.kakaobank.com"/>
+      <outline type="rss" text="LY Corporation (LINE)" title="LY Corporation (LINE)" xmlUrl="https://techblog.lycorp.co.jp/ko/feed/index.xml" htmlUrl="https://techblog.lycorp.co.jp/ko"/>
+      <outline type="rss" text="당근" title="당근" xmlUrl="https://medium.com/feed/daangn" htmlUrl="https://medium.com/daangn"/>
+      <outline type="rss" text="뱅크샐러드" title="뱅크샐러드" xmlUrl="https://blog.banksalad.com/rss.xml" htmlUrl="https://blog.banksalad.com"/>
+      <outline type="rss" text="NHN Cloud" title="NHN Cloud" xmlUrl="https://meetup.nhncloud.com/rss" htmlUrl="https://meetup.nhncloud.com"/>
+      <outline type="rss" text="kt cloud" title="kt cloud" xmlUrl="https://tech.ktcloud.com/rss" htmlUrl="https://tech.ktcloud.com"/>
+      <outline type="rss" text="AWS 기술블로그" title="AWS 기술블로그" xmlUrl="https://aws.amazon.com/ko/blogs/tech/feed/" htmlUrl="https://aws.amazon.com/ko/blogs/tech/"/>
+      <outline type="rss" text="하이퍼커넥트" title="하이퍼커넥트" xmlUrl="https://hyperconnect.github.io/feed.xml" htmlUrl="https://hyperconnect.github.io"/>
+      <outline type="rss" text="왓챠" title="왓챠" xmlUrl="https://medium.com/feed/watcha" htmlUrl="https://medium.com/watcha"/>
+      <outline type="rss" text="여기어때" title="여기어때" xmlUrl="https://techblog.gccompany.co.kr/feed" htmlUrl="https://techblog.gccompany.co.kr"/>
+      <outline type="rss" text="무신사" title="무신사" xmlUrl="https://medium.com/feed/musinsa-tech" htmlUrl="https://medium.com/musinsa-tech"/>
+      <outline type="rss" text="원티드랩" title="원티드랩" xmlUrl="https://medium.com/feed/wantedjobs" htmlUrl="https://medium.com/wantedjobs"/>
+      <outline type="rss" text="SSG" title="SSG" xmlUrl="https://medium.com/feed/ssgtech" htmlUrl="https://medium.com/ssgtech"/>
+      <outline type="rss" text="버즈빌" title="버즈빌" xmlUrl="https://tech.buzzvil.com/index.xml" htmlUrl="https://tech.buzzvil.com"/>
+      <outline type="rss" text="요기요" title="요기요" xmlUrl="https://techblog.yogiyo.co.kr/feed" htmlUrl="https://techblog.yogiyo.co.kr"/>
+      <outline type="rss" text="올리브영" title="올리브영" xmlUrl="https://oliveyoung.tech/rss.xml" htmlUrl="https://oliveyoung.tech"/>
+      <outline type="rss" text="CJ온스타일" title="CJ온스타일" xmlUrl="https://medium.com/feed/cj-onstyle" htmlUrl="https://medium.com/cj-onstyle"/>
+      <outline type="rss" text="파이토치 한국 사용자 모임" title="파이토치 한국 사용자 모임" xmlUrl="https://discuss.pytorch.kr/c/news/14.rss" htmlUrl="https://discuss.pytorch.kr"/>
+      <outline type="rss" text="구글 코리아 블로그" title="구글 코리아 블로그" xmlUrl="https://blog.google/intl/ko-kr/rss/" htmlUrl="https://blog.google/intl/ko-kr/"/>
+      <outline type="rss" text="ZDNet Korea" title="ZDNet Korea" xmlUrl="https://zdnet.co.kr/feed" htmlUrl="https://zdnet.co.kr"/>
+      <outline type="rss" text="ITWorld Korea" title="ITWorld Korea" xmlUrl="https://www.itworld.co.kr/feed/" htmlUrl="https://www.itworld.co.kr"/>
+      <outline type="rss" text="전자신문" title="전자신문" xmlUrl="https://rss.etnews.com/Section901.xml" htmlUrl="https://www.etnews.com"/>
+      <outline type="rss" text="블로터" title="블로터" xmlUrl="https://www.bloter.net/rss/allArticle.xml" htmlUrl="https://www.bloter.net"/>
+      <outline type="rss" text="AI타임스" title="AI타임스" xmlUrl="https://www.aitimes.com/rss/allArticle.xml" htmlUrl="https://www.aitimes.com"/>
+      <outline type="rss" text="바이라인네트워크" title="바이라인네트워크" xmlUrl="https://byline.network/feed/" htmlUrl="https://byline.network"/>
+      <outline type="rss" text="IT조선" title="IT조선" xmlUrl="https://it.chosun.com/rss/allArticle.xml" htmlUrl="https://it.chosun.com"/>
+      <outline type="rss" text="한국경제 IT" title="한국경제 IT" xmlUrl="https://www.hankyung.com/feed/it" htmlUrl="https://www.hankyung.com/it"/>
+    </outline>
+    <outline text="뉴스" title="뉴스">
+      <outline type="rss" text="연합뉴스" title="연합뉴스" xmlUrl="https://www.yna.co.kr/rss/news.xml" htmlUrl="https://www.yna.co.kr"/>
+      <outline type="rss" text="연합뉴스TV" title="연합뉴스TV" xmlUrl="https://www.yonhapnewstv.co.kr/browse/feed/" htmlUrl="https://www.yonhapnewstv.co.kr"/>
+      <outline type="rss" text="뉴시스 속보" title="뉴시스 속보" xmlUrl="https://www.newsis.com/RSS/sokbo.xml" htmlUrl="https://www.newsis.com"/>
+      <outline type="rss" text="SBS 뉴스" title="SBS 뉴스" xmlUrl="https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER" htmlUrl="https://news.sbs.co.kr"/>
+      <outline type="rss" text="JTBC 속보" title="JTBC 속보" xmlUrl="https://news-ex.jtbc.co.kr/v1/get/rss/newsflesh" htmlUrl="https://news.jtbc.co.kr"/>
+      <outline type="rss" text="조선일보" title="조선일보" xmlUrl="https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml" htmlUrl="https://www.chosun.com"/>
+      <outline type="rss" text="동아일보" title="동아일보" xmlUrl="https://rss.donga.com/total.xml" htmlUrl="https://www.donga.com"/>
+      <outline type="rss" text="경향신문" title="경향신문" xmlUrl="https://www.khan.co.kr/rss/rssdata/total_news.xml" htmlUrl="https://www.khan.co.kr"/>
+      <outline type="rss" text="한겨레" title="한겨레" xmlUrl="https://www.hani.co.kr/rss/" htmlUrl="https://www.hani.co.kr"/>
+      <outline type="rss" text="오마이뉴스" title="오마이뉴스" xmlUrl="https://rss.ohmynews.com/rss/ohmynews.xml" htmlUrl="https://www.ohmynews.com"/>
+      <outline type="rss" text="프레시안" title="프레시안" xmlUrl="https://www.pressian.com/api/v3/site/rss/news" htmlUrl="https://www.pressian.com"/>
+      <outline type="rss" text="노컷뉴스" title="노컷뉴스" xmlUrl="https://rss.nocutnews.co.kr/nocutnews.xml" htmlUrl="https://www.nocutnews.co.kr"/>
+      <outline type="rss" text="BBC 코리아" title="BBC 코리아" xmlUrl="https://feeds.bbci.co.uk/korean/rss.xml" htmlUrl="https://www.bbc.com/korean"/>
+    </outline>
+    <outline text="경제" title="경제">
+      <outline type="rss" text="연합뉴스 경제" title="연합뉴스 경제" xmlUrl="https://www.yna.co.kr/rss/economy.xml" htmlUrl="https://www.yna.co.kr/economy"/>
+      <outline type="rss" text="연합인포맥스" title="연합인포맥스" xmlUrl="https://news.einfomax.co.kr/rss/allArticle.xml" htmlUrl="https://news.einfomax.co.kr"/>
+      <outline type="rss" text="한국경제" title="한국경제" xmlUrl="https://www.hankyung.com/feed/economy" htmlUrl="https://www.hankyung.com/economy"/>
+      <outline type="rss" text="한국경제 증권" title="한국경제 증권" xmlUrl="https://www.hankyung.com/feed/finance" htmlUrl="https://www.hankyung.com/finance"/>
+      <outline type="rss" text="매일경제" title="매일경제" xmlUrl="https://www.mk.co.kr/rss/30000001/" htmlUrl="https://www.mk.co.kr"/>
+      <outline type="rss" text="매일경제 경제" title="매일경제 경제" xmlUrl="https://www.mk.co.kr/rss/40300001/" htmlUrl="https://www.mk.co.kr/news/economy/"/>
+      <outline type="rss" text="서울경제" title="서울경제" xmlUrl="https://www.sedaily.com/RSS/Economy" htmlUrl="https://www.sedaily.com"/>
+      <outline type="rss" text="조선비즈" title="조선비즈" xmlUrl="https://biz.chosun.com/arc/outboundfeeds/rss/?outputType=xml" htmlUrl="https://biz.chosun.com"/>
+      <outline type="rss" text="머니투데이" title="머니투데이" xmlUrl="https://rss.mt.co.kr/mt_news.xml" htmlUrl="https://www.mt.co.kr"/>
+      <outline type="rss" text="이데일리" title="이데일리" xmlUrl="https://rss.edaily.co.kr/edaily_news.xml" htmlUrl="https://www.edaily.co.kr"/>
+      <outline type="rss" text="아시아경제" title="아시아경제" xmlUrl="https://www.asiae.co.kr/rss/all.htm" htmlUrl="https://www.asiae.co.kr"/>
+      <outline type="rss" text="파이낸셜뉴스" title="파이낸셜뉴스" xmlUrl="https://www.fnnews.com/rss/r20/fn_realnews_all.xml" htmlUrl="https://www.fnnews.com"/>
+      <outline type="rss" text="SBS 경제" title="SBS 경제" xmlUrl="https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=02&amp;plink=RSSREADER" htmlUrl="https://news.sbs.co.kr"/>
+    </outline>
+    <outline text="전자기기" title="전자기기">
+      <outline type="rss" text="삼성전자 뉴스룸" title="삼성전자 뉴스룸" xmlUrl="https://news.samsung.com/kr/feed" htmlUrl="https://news.samsung.com/kr"/>
+      <outline type="rss" text="애플 코리아 뉴스룸" title="애플 코리아 뉴스룸" xmlUrl="https://www.apple.com/kr/newsroom/rss-feed.rss" htmlUrl="https://www.apple.com/kr/newsroom/"/>
+      <outline type="rss" text="SK하이닉스 뉴스룸" title="SK하이닉스 뉴스룸" xmlUrl="https://news.skhynix.co.kr/feed/" htmlUrl="https://news.skhynix.co.kr"/>
+      <outline type="rss" text="IT동아 리뷰" title="IT동아 리뷰" xmlUrl="https://it.donga.com/feeds/rss/review/" htmlUrl="https://it.donga.com"/>
+    </outline>
+    <outline text="게임" title="게임">
+      <outline type="rss" text="게임메카" title="게임메카" xmlUrl="https://www.gamemeca.com/rss.php" htmlUrl="https://www.gamemeca.com"/>
+      <outline type="rss" text="게임동아" title="게임동아" xmlUrl="https://game.donga.com/feeds/rss/" htmlUrl="https://game.donga.com"/>
+      <outline type="rss" text="게임플" title="게임플" xmlUrl="https://www.gameple.co.kr/rss/allArticle.xml" htmlUrl="https://www.gameple.co.kr"/>
+      <outline type="rss" text="게임인사이트" title="게임인사이트" xmlUrl="https://www.gameinsight.co.kr/rss/allArticle.xml" htmlUrl="https://www.gameinsight.co.kr"/>
+      <outline type="rss" text="인벤" title="인벤" xmlUrl="https://feeds.feedburner.com/inven" htmlUrl="https://www.inven.co.kr"/>
+      <outline type="rss" text="경향게임스" title="경향게임스" xmlUrl="https://www.khgames.co.kr/rss/allArticle.xml" htmlUrl="https://www.khgames.co.kr"/>
+    </outline>
+    <outline text="자동차" title="자동차">
+      <outline type="rss" text="모터그래프" title="모터그래프" xmlUrl="https://www.motorgraph.com/rss/allArticle.xml" htmlUrl="https://www.motorgraph.com"/>
+    </outline>
+    <outline text="공공기관" title="공공기관">
+      <outline type="rss" text="기획재정부 보도자료" title="기획재정부 보도자료" xmlUrl="https://www.moef.go.kr/com/detailRssTagService.do?bbsId=MOSFBBS_000000000028" htmlUrl="https://www.moef.go.kr"/>
+      <outline type="rss" text="과학기술정보통신부 보도자료" title="과학기술정보통신부 보도자료" xmlUrl="https://www.msit.go.kr/user/rss/rss.do?bbsSeqNo=94" htmlUrl="https://www.msit.go.kr"/>
+      <outline type="rss" text="보건복지부 보도자료" title="보건복지부 보도자료" xmlUrl="https://www.mohw.go.kr/rss/board.es?mid=a10503000000&amp;bid=0027" htmlUrl="https://www.mohw.go.kr"/>
+      <outline type="rss" text="국토교통부 보도자료" title="국토교통부 보도자료" xmlUrl="https://www.molit.go.kr/dev/board/board_rss.jsp?rss_id=NEWS" htmlUrl="https://www.molit.go.kr"/>
+      <outline type="rss" text="식품의약품안전처 보도자료" title="식품의약품안전처 보도자료" xmlUrl="https://www.mfds.go.kr/www/rss/brd.do?brdId=ntc0021" htmlUrl="https://www.mfds.go.kr"/>
+      <outline type="rss" text="국가데이터처 보도자료" title="국가데이터처 보도자료" xmlUrl="https://www.mods.go.kr/board.es?mid=a10301010000&amp;bid=a103010100&amp;act=rss" htmlUrl="https://www.mods.go.kr"/>
+      <outline type="rss" text="한국은행 보도자료" title="한국은행 보도자료" xmlUrl="https://www.bok.or.kr/portal/bbs/P0000559/news.rss" htmlUrl="https://www.bok.or.kr"/>
+      <outline type="rss" text="한국은행 블로그" title="한국은행 블로그" xmlUrl="https://www.bok.or.kr/portal/bbs/B0000347/news.rss" htmlUrl="https://www.bok.or.kr"/>
+      <outline type="rss" text="KISA 보호나라 보안공지" title="KISA 보호나라 보안공지" xmlUrl="https://www.boho.or.kr/kr/rss.do?bbsId=B0000133" htmlUrl="https://www.boho.or.kr"/>
+      <outline type="rss" text="서울시 행정" title="서울시 행정" xmlUrl="https://news.seoul.go.kr/gov/feed" htmlUrl="https://news.seoul.go.kr/gov/"/>
+    </outline>
+  </body>
+</opml>

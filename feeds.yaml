@@ -1,0 +1,342 @@
+# name, url, site, category (tech news economy gadget game auto public), note(선택)
+- name: GeekNews
+  url: https://news.hada.io/rss/news
+  site: https://news.hada.io
+  category: tech
+- name: 요즘IT
+  url: https://yozm.wishket.com/magazine/feed/
+  site: https://yozm.wishket.com/magazine/
+  category: tech
+- name: 우아한형제들
+  url: https://techblog.woowahan.com/feed/
+  site: https://techblog.woowahan.com
+  category: tech
+- name: 토스
+  url: https://toss.tech/rss.xml
+  site: https://toss.tech
+  category: tech
+- name: 네이버 D2
+  url: https://d2.naver.com/d2.atom
+  site: https://d2.naver.com
+  category: tech
+- name: 카카오
+  url: https://tech.kakao.com/feed/
+  site: https://tech.kakao.com
+  category: tech
+- name: 카카오페이
+  url: https://tech.kakaopay.com/rss
+  site: https://tech.kakaopay.com
+  category: tech
+- name: 카카오뱅크
+  url: https://tech.kakaobank.com/index.xml
+  site: https://tech.kakaobank.com
+  category: tech
+- name: LY Corporation (LINE)
+  url: https://techblog.lycorp.co.jp/ko/feed/index.xml
+  site: https://techblog.lycorp.co.jp/ko
+  category: tech
+- name: 당근
+  url: https://medium.com/feed/daangn
+  site: https://medium.com/daangn
+  category: tech
+- name: 뱅크샐러드
+  url: https://blog.banksalad.com/rss.xml
+  site: https://blog.banksalad.com
+  category: tech
+- name: NHN Cloud
+  url: https://meetup.nhncloud.com/rss
+  site: https://meetup.nhncloud.com
+  category: tech
+- name: kt cloud
+  url: https://tech.ktcloud.com/rss
+  site: https://tech.ktcloud.com
+  category: tech
+- name: AWS 기술블로그
+  url: https://aws.amazon.com/ko/blogs/tech/feed/
+  site: https://aws.amazon.com/ko/blogs/tech/
+  category: tech
+- name: 하이퍼커넥트
+  url: https://hyperconnect.github.io/feed.xml
+  site: https://hyperconnect.github.io
+  category: tech
+- name: 왓챠
+  url: https://medium.com/feed/watcha
+  site: https://medium.com/watcha
+  category: tech
+- name: 데브시스터즈
+  url: https://tech.devsisters.com/rss.xml
+  site: https://tech.devsisters.com
+  category: tech
+- name: 여기어때
+  url: https://techblog.gccompany.co.kr/feed
+  site: https://techblog.gccompany.co.kr
+  category: tech
+- name: 무신사
+  url: https://medium.com/feed/musinsa-tech
+  site: https://medium.com/musinsa-tech
+  category: tech
+- name: 원티드랩
+  url: https://medium.com/feed/wantedjobs
+  site: https://medium.com/wantedjobs
+  category: tech
+- name: SSG
+  url: https://medium.com/feed/ssgtech
+  site: https://medium.com/ssgtech
+  category: tech
+- name: 롯데ON
+  url: https://techblog.lotteon.com/feed
+  site: https://techblog.lotteon.com
+  category: tech
+- name: 버즈빌
+  url: https://tech.buzzvil.com/index.xml
+  site: https://tech.buzzvil.com
+  category: tech
+- name: 요기요
+  url: https://techblog.yogiyo.co.kr/feed
+  site: https://techblog.yogiyo.co.kr
+  category: tech
+- name: 올리브영
+  url: https://oliveyoung.tech/rss.xml
+  site: https://oliveyoung.tech
+  category: tech
+- name: CJ온스타일
+  url: https://medium.com/feed/cj-onstyle
+  site: https://medium.com/cj-onstyle
+  category: tech
+- name: 마이리얼트립
+  url: https://medium.com/feed/myrealtrip-product
+  site: https://medium.com/myrealtrip-product
+  category: tech
+- name: 44BITS
+  url: https://www.44bits.io/ko/feed/all
+  site: https://www.44bits.io
+  category: tech
+- name: 파이토치 한국 사용자 모임
+  url: https://discuss.pytorch.kr/c/news/14.rss
+  site: https://discuss.pytorch.kr
+  category: tech
+- name: 구글 코리아 블로그
+  url: https://blog.google/intl/ko-kr/rss/
+  site: https://blog.google/intl/ko-kr/
+  category: tech
+- name: ZDNet Korea
+  url: https://zdnet.co.kr/feed
+  site: https://zdnet.co.kr
+  category: tech
+- name: ITWorld Korea
+  url: https://www.itworld.co.kr/feed/
+  site: https://www.itworld.co.kr
+  category: tech
+- name: 전자신문
+  url: https://rss.etnews.com/Section901.xml
+  site: https://www.etnews.com
+  category: tech
+- name: 블로터
+  url: https://www.bloter.net/rss/allArticle.xml
+  site: https://www.bloter.net
+  category: tech
+- name: AI타임스
+  url: https://www.aitimes.com/rss/allArticle.xml
+  site: https://www.aitimes.com
+  category: tech
+- name: 바이라인네트워크
+  url: https://byline.network/feed/
+  site: https://byline.network
+  category: tech
+- name: IT조선
+  url: https://it.chosun.com/rss/allArticle.xml
+  site: https://it.chosun.com
+  category: tech
+- name: 한국경제 IT
+  url: https://www.hankyung.com/feed/it
+  site: https://www.hankyung.com/it
+  category: tech
+- name: 연합뉴스
+  url: https://www.yna.co.kr/rss/news.xml
+  site: https://www.yna.co.kr
+  category: news
+- name: 연합뉴스TV
+  url: https://www.yonhapnewstv.co.kr/browse/feed/
+  site: https://www.yonhapnewstv.co.kr
+  category: news
+- name: 뉴시스 속보
+  url: https://www.newsis.com/RSS/sokbo.xml
+  site: https://www.newsis.com
+  category: news
+- name: SBS 뉴스
+  url: https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER
+  site: https://news.sbs.co.kr
+  category: news
+- name: JTBC 속보
+  url: https://news-ex.jtbc.co.kr/v1/get/rss/newsflesh
+  site: https://news.jtbc.co.kr
+  category: news
+- name: 조선일보
+  url: https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml
+  site: https://www.chosun.com
+  category: news
+- name: 동아일보
+  url: https://rss.donga.com/total.xml
+  site: https://www.donga.com
+  category: news
+- name: 경향신문
+  url: https://www.khan.co.kr/rss/rssdata/total_news.xml
+  site: https://www.khan.co.kr
+  category: news
+- name: 한겨레
+  url: https://www.hani.co.kr/rss/
+  site: https://www.hani.co.kr
+  category: news
+- name: 오마이뉴스
+  url: https://rss.ohmynews.com/rss/ohmynews.xml
+  site: https://www.ohmynews.com
+  category: news
+- name: 프레시안
+  url: https://www.pressian.com/api/v3/site/rss/news
+  site: https://www.pressian.com
+  category: news
+- name: 노컷뉴스
+  url: https://rss.nocutnews.co.kr/nocutnews.xml
+  site: https://www.nocutnews.co.kr
+  category: news
+- name: BBC 코리아
+  url: https://feeds.bbci.co.uk/korean/rss.xml
+  site: https://www.bbc.com/korean
+  category: news
+- name: 연합뉴스 경제
+  url: https://www.yna.co.kr/rss/economy.xml
+  site: https://www.yna.co.kr/economy
+  category: economy
+- name: 연합인포맥스
+  url: https://news.einfomax.co.kr/rss/allArticle.xml
+  site: https://news.einfomax.co.kr
+  category: economy
+- name: 한국경제
+  url: https://www.hankyung.com/feed/economy
+  site: https://www.hankyung.com/economy
+  category: economy
+- name: 한국경제 증권
+  url: https://www.hankyung.com/feed/finance
+  site: https://www.hankyung.com/finance
+  category: economy
+- name: 매일경제
+  url: https://www.mk.co.kr/rss/30000001/
+  site: https://www.mk.co.kr
+  category: economy
+- name: 매일경제 경제
+  url: https://www.mk.co.kr/rss/40300001/
+  site: https://www.mk.co.kr/news/economy/
+  category: economy
+- name: 서울경제
+  url: https://www.sedaily.com/RSS/Economy
+  site: https://www.sedaily.com
+  category: economy
+- name: 조선비즈
+  url: https://biz.chosun.com/arc/outboundfeeds/rss/?outputType=xml
+  site: https://biz.chosun.com
+  category: economy
+  note: 일본어 기사 섞임
+- name: 머니투데이
+  url: https://rss.mt.co.kr/mt_news.xml
+  site: https://www.mt.co.kr
+  category: economy
+- name: 이데일리
+  url: https://rss.edaily.co.kr/edaily_news.xml
+  site: https://www.edaily.co.kr
+  category: economy
+- name: 아시아경제
+  url: https://www.asiae.co.kr/rss/all.htm
+  site: https://www.asiae.co.kr
+  category: economy
+- name: 파이낸셜뉴스
+  url: https://www.fnnews.com/rss/r20/fn_realnews_all.xml
+  site: https://www.fnnews.com
+  category: economy
+- name: SBS 경제
+  url: https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=02&plink=RSSREADER
+  site: https://news.sbs.co.kr
+  category: economy
+- name: 삼성전자 뉴스룸
+  url: https://news.samsung.com/kr/feed
+  site: https://news.samsung.com/kr
+  category: gadget
+- name: 애플 코리아 뉴스룸
+  url: https://www.apple.com/kr/newsroom/rss-feed.rss
+  site: https://www.apple.com/kr/newsroom/
+  category: gadget
+- name: SK하이닉스 뉴스룸
+  url: https://news.skhynix.co.kr/feed/
+  site: https://news.skhynix.co.kr
+  category: gadget
+- name: IT동아 리뷰
+  url: https://it.donga.com/feeds/rss/review/
+  site: https://it.donga.com
+  category: gadget
+- name: 게임메카
+  url: https://www.gamemeca.com/rss.php
+  site: https://www.gamemeca.com
+  category: game
+- name: 게임동아
+  url: https://game.donga.com/feeds/rss/
+  site: https://game.donga.com
+  category: game
+- name: 게임플
+  url: https://www.gameple.co.kr/rss/allArticle.xml
+  site: https://www.gameple.co.kr
+  category: game
+- name: 게임인사이트
+  url: https://www.gameinsight.co.kr/rss/allArticle.xml
+  site: https://www.gameinsight.co.kr
+  category: game
+- name: 인벤
+  url: https://feeds.feedburner.com/inven
+  site: https://www.inven.co.kr
+  category: game
+- name: 경향게임스
+  url: https://www.khgames.co.kr/rss/allArticle.xml
+  site: https://www.khgames.co.kr
+  category: game
+- name: 모터그래프
+  url: https://www.motorgraph.com/rss/allArticle.xml
+  site: https://www.motorgraph.com
+  category: auto
+- name: 기획재정부 보도자료
+  url: https://www.moef.go.kr/com/detailRssTagService.do?bbsId=MOSFBBS_000000000028
+  site: https://www.moef.go.kr
+  category: public
+- name: 과학기술정보통신부 보도자료
+  url: https://www.msit.go.kr/user/rss/rss.do?bbsSeqNo=94
+  site: https://www.msit.go.kr
+  category: public
+- name: 보건복지부 보도자료
+  url: https://www.mohw.go.kr/rss/board.es?mid=a10503000000&bid=0027
+  site: https://www.mohw.go.kr
+  category: public
+- name: 국토교통부 보도자료
+  url: https://www.molit.go.kr/dev/board/board_rss.jsp?rss_id=NEWS
+  site: https://www.molit.go.kr
+  category: public
+- name: 식품의약품안전처 보도자료
+  url: https://www.mfds.go.kr/www/rss/brd.do?brdId=ntc0021
+  site: https://www.mfds.go.kr
+  category: public
+- name: 국가데이터처 보도자료
+  url: https://www.mods.go.kr/board.es?mid=a10301010000&bid=a103010100&act=rss
+  site: https://www.mods.go.kr
+  category: public
+- name: 한국은행 보도자료
+  url: https://www.bok.or.kr/portal/bbs/P0000559/news.rss
+  site: https://www.bok.or.kr
+  category: public
+- name: 한국은행 블로그
+  url: https://www.bok.or.kr/portal/bbs/B0000347/news.rss
+  site: https://www.bok.or.kr
+  category: public
+- name: KISA 보호나라 보안공지
+  url: https://www.boho.or.kr/kr/rss.do?bbsId=B0000133
+  site: https://www.boho.or.kr
+  category: public
+- name: 서울시 행정
+  url: https://news.seoul.go.kr/gov/feed
+  site: https://news.seoul.go.kr/gov/
+  category: public

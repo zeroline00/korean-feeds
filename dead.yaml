@@ -1,0 +1,85 @@
+# 쓰지 않는 피드와 이유. 되살아난 것을 확인하면 feeds.yaml 로 옮긴다.
+- name: 디지털데일리
+  url: https://www.ddaily.co.kr/rss/S1N1.xml
+  reason: 빈 피드
+  checked: '2026-12-30'
+- name: 디스이즈게임
+  url: https://www.thisisgame.com/rss
+  reason: '404'
+  checked: '2026-12-30'
+- name: 게임포커스
+  url: https://www.gamefocus.co.kr/rss/allArticle.xml
+  reason: '404'
+  checked: '2026-12-30'
+- name: 게임조선
+  url: https://www.gamechosun.co.kr/rss.xml
+  reason: '404'
+  checked: '2026-12-30'
+- name: LG전자 뉴스룸
+  url: https://live.lge.co.kr/feed/
+  reason: 접속 불가
+  checked: '2026-12-30'
+- name: 케이벤치
+  url: https://kbench.com/rss.xml
+  reason: TLS 연결 실패
+  checked: '2026-12-30'
+- name: 더기어
+  url: https://thegear.kr/rss/allArticle.xml
+  reason: 1년 넘게 갱신 없음
+  checked: '2026-12-30'
+- name: 국세청
+  url: https://www.nts.go.kr/nts/na/ntt/rssFeed.do?mi=2201&bbsId=1028
+  reason: '404'
+  checked: '2026-12-30'
+- name: 금융위원회
+  url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111
+  reason: '503'
+  checked: '2026-12-30'
+- name: 컬리
+  url: https://helloworld.kurly.com/feed.xml
+  reason: 자동 요청 차단 (403)
+  checked: '2026-12-30'
+- name: 쿠팡 엔지니어링
+  url: https://medium.com/feed/coupang-engineering
+  reason: 1년 넘게 갱신 없음
+  checked: '2026-12-30'
+- name: 29CM
+  url: https://medium.com/feed/29cm
+  reason: 무신사 테크 블로그로 이전
+  checked: '2026-12-30'
+- name: 직방
+  url: https://medium.com/feed/zigbang
+  reason: 1년 넘게 갱신 없음
+  checked: '2026-12-30'
+- name: NC Research
+  url: https://ncsoft.github.io/ncresearch/feed.xml
+  reason: 1년 넘게 갱신 없음
+  checked: '2026-12-30'
+- name: 카카오엔터프라이즈
+  url: https://tech.kakaoenterprise.com/feed
+  reason: 1년 넘게 갱신 없음
+  checked: '2026-12-30'
+- name: 화해
+  url: https://blog.hwahae.co.kr/rss.xml
+  reason: 1년 넘게 갱신 없음
+  checked: '2026-12-30'
+- name: ZUM
+  url: https://zuminternet.github.io/feed.xml
+  reason: 1년 넘게 갱신 없음
+  checked: '2026-12-30'
+- name: 야놀자
+  url: https://medium.com/feed/yanoljacloud-tech
+  reason: 1년 넘게 갱신 없음
+  checked: '2026-12-30'
+- name: 번개장터
+  url: https://medium.com/feed/bunjang-tech-blog
+  reason: 1년 넘게 갱신 없음
+  checked: '2026-12-30'
+- name: LINE Engineering
+  url: https://engineering.linecorp.com/ko/feed/
+  reason: LY Corporation 피드로 연결됨 (중복)
+  checked: '2026-12-30'
+- name: 스포카
+  url: https://spoqa.github.io/rss
+  reason: 다른 블로그로 연결됨
+  checked: '2026-12-30'
