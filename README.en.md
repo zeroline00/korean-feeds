@@ -80,7 +80,7 @@ Import [`feeds.opml`](feeds.opml) into your reader. It holds working (✅) and u
 | [한겨레](https://www.hani.co.kr) | [RSS](https://www.hani.co.kr/rss/) | ✅ | summary | no dates |
 | [오마이뉴스](https://www.ohmynews.com) | [RSS](https://rss.ohmynews.com/rss/ohmynews.xml) | ✅ | summary |  |
 | [프레시안](https://www.pressian.com) | [RSS](https://www.pressian.com/api/v3/site/rss/news) | ✅ | summary | no timezone |
-| [노컷뉴스](https://www.nocutnews.co.kr) | [RSS](https://rss.nocutnews.co.kr/nocutnews.xml) | ✅ | summary |  |
+| [노컷뉴스](https://www.nocutnews.co.kr) | [RSS](https://rss.nocutnews.co.kr/nocutnews.xml) | ✅ | full text |  |
 | [BBC 코리아](https://www.bbc.com/korean) | [RSS](https://feeds.bbci.co.uk/korean/rss.xml) | ✅ | summary |  |
 
 ### Economy
@@ -94,7 +94,7 @@ Import [`feeds.opml`](feeds.opml) into your reader. It holds working (✅) and u
 | [매일경제](https://www.mk.co.kr) | [RSS](https://www.mk.co.kr/rss/30000001/) | ✅ | summary |  |
 | [매일경제 경제](https://www.mk.co.kr/news/economy/) | [RSS](https://www.mk.co.kr/rss/40300001/) | ✅ | summary |  |
 | [서울경제](https://www.sedaily.com) | [RSS](https://www.sedaily.com/RSS/Economy) | ✅ | summary |  |
-| [조선비즈](https://biz.chosun.com) | [RSS](https://biz.chosun.com/arc/outboundfeeds/rss/?outputType=xml) | ✅ | summary |  |
+| [조선비즈](https://biz.chosun.com) | [RSS](https://biz.chosun.com/arc/outboundfeeds/rss/?outputType=xml) | ✅ | full text |  |
 | [머니투데이](https://www.mt.co.kr) | [RSS](https://rss.mt.co.kr/mt_news.xml) | ✅ | summary |  |
 | [이데일리](https://www.edaily.co.kr) | [RSS](https://rss.edaily.co.kr/edaily_news.xml) | ✅ | summary |  |
 | [아시아경제](https://www.asiae.co.kr) | [RSS](https://www.asiae.co.kr/rss/all.htm) | ✅ | summary |  |

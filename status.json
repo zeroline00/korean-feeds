@@ -12,7 +12,7 @@
    "fail_date": "",
    "fails": 0,
    "flags": [],
-   "kind": "summary",
+   "kind": "full",
    "since": "2026-12-30",
    "state": "ok"
   },
@@ -282,7 +282,7 @@
    "fail_date": "",
    "fails": 0,
    "flags": [],
-   "kind": "summary",
+   "kind": "full",
    "since": "2026-12-30",
    "state": "ok"
   },
@@ -417,8 +417,8 @@
    "state": "ok"
   },
   "https://www.asiae.co.kr/rss/all.htm": {
-   "fail_date": "",
-   "fails": 0,
+   "fail_date": "2026-12-30",
+   "fails": 1,
    "flags": [],
    "kind": "summary",
    "since": "2026-12-30",
