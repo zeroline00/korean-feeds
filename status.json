@@ -131,8 +131,8 @@
    "state": "ok"
   },
   "https://medium.com/feed/myrealtrip-product": {
-   "fail_date": "",
-   "fails": 0,
+   "fail_date": "2026-12-30",
+   "fails": 1,
    "flags": [],
    "kind": "full",
    "since": "2026-12-30",
@@ -231,8 +231,8 @@
    "state": "ok"
   },
   "https://news.skhynix.co.kr/feed/": {
-   "fail_date": "",
-   "fails": 0,
+   "fail_date": "2026-12-30",
+   "fails": 1,
    "flags": [],
    "kind": "summary",
    "since": "2026-12-30",
@@ -367,8 +367,8 @@
    "state": "ok"
   },
   "https://techblog.woowahan.com/feed/": {
-   "fail_date": "",
-   "fails": 0,
+   "fail_date": "2026-12-30",
+   "fails": 1,
    "flags": [],
    "kind": "full",
    "since": "2026-12-30",
@@ -697,8 +697,8 @@
    "state": "ok"
   },
   "https://yozm.wishket.com/magazine/feed/": {
-   "fail_date": "",
-   "fails": 0,
+   "fail_date": "2026-12-30",
+   "fails": 1,
    "flags": [
     "no_date"
    ],
