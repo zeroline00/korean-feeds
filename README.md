@@ -29,8 +29,8 @@
 | 이름 | RSS | 상태 | 본문 | 비고 |
 |---|---|---|---|---|
 | [GeekNews](https://news.hada.io) | [RSS](https://news.hada.io/rss/news) | ✅ | 요약 |  |
-| [요즘IT](https://yozm.wishket.com/magazine/) | [RSS](https://yozm.wishket.com/magazine/feed/) | ✅ | 요약 | 날짜 없음 |
-| [우아한형제들](https://techblog.woowahan.com) | [RSS](https://techblog.woowahan.com/feed/) | ✅ | 전문 |  |
+| [요즘IT](https://yozm.wishket.com/magazine/) | [RSS](https://yozm.wishket.com/magazine/feed/) | ✅ | 요약 | 날짜 없음, 국내에서는 되지만 GitHub Actions 에서 실패 |
+| [우아한형제들](https://techblog.woowahan.com) | [RSS](https://techblog.woowahan.com/feed/) | ✅ | 전문 | 국내에서는 되지만 GitHub Actions 에서 실패 |
 | [토스](https://toss.tech) | [RSS](https://toss.tech/rss.xml) | ✅ | 전문 |  |
 | [네이버 D2](https://d2.naver.com) | [RSS](https://d2.naver.com/d2.atom) | ✅ | 전문 |  |
 | [카카오](https://tech.kakao.com) | [RSS](https://tech.kakao.com/feed/) | ✅ | 요약 |  |
@@ -109,7 +109,7 @@
 |---|---|---|---|---|
 | [삼성전자 뉴스룸](https://news.samsung.com/kr) | [RSS](https://news.samsung.com/kr/feed) | ✅ | 전문 |  |
 | [애플 코리아 뉴스룸](https://www.apple.com/kr/newsroom/) | [RSS](https://www.apple.com/kr/newsroom/rss-feed.rss) | ✅ | 요약 |  |
-| [SK하이닉스 뉴스룸](https://news.skhynix.co.kr) | [RSS](https://news.skhynix.co.kr/feed/) | ✅ | 요약 |  |
+| [SK하이닉스 뉴스룸](https://news.skhynix.co.kr) | [RSS](https://news.skhynix.co.kr/feed/) | ✅ | 요약 | 국내에서는 되지만 GitHub Actions 에서 실패 |
 | [IT동아 리뷰](https://it.donga.com) | [RSS](https://it.donga.com/feeds/rss/review/) | ✅ | 전문 |  |
 
 ### 게임

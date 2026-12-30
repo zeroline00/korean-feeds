@@ -7,10 +7,12 @@
   url: https://yozm.wishket.com/magazine/feed/
   site: https://yozm.wishket.com/magazine/
   category: tech
+  note: 국내에서는 되지만 GitHub Actions 에서 실패
 - name: 우아한형제들
   url: https://techblog.woowahan.com/feed/
   site: https://techblog.woowahan.com
   category: tech
+  note: 국내에서는 되지만 GitHub Actions 에서 실패
 - name: 토스
   url: https://toss.tech/rss.xml
   site: https://toss.tech
@@ -268,6 +270,7 @@
   url: https://news.skhynix.co.kr/feed/
   site: https://news.skhynix.co.kr
   category: gadget
+  note: 국내에서는 되지만 GitHub Actions 에서 실패
 - name: IT동아 리뷰
   url: https://it.donga.com/feeds/rss/review/
   site: https://it.donga.com
