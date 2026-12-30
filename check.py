@@ -28,7 +28,10 @@ CATEGORIES = {
     "public": ("공공기관", "Public sector"),
 }
 STATES = {"ok": ("✅", "✅"), "stale": ("💤 갱신 멈춤", "💤 stale"), "blocked": ("🚫 차단", "🚫 blocked"),
-          "empty": ("∅ 빈 피드", "∅ empty"), "down": ("❌ 접속 불가", "❌ down")}
+          "empty": ("∅ 빈 피드", "∅ empty"), "down": ("❌ 없어짐", "❌ gone"),
+          "unverified": ("🌏 자동 확인 불가", "🌏 unverified")}
+# The checker runs outside Korea, so not reaching a feed proves nothing about the feed.
+USABLE = ("ok", "unverified")
 FLAGS = {"no_date": ("날짜 없음", "no dates"), "no_timezone": ("시간대 없음", "no timezone")}
 KINDS = {"full": ("전문", "full text"), "summary": ("요약", "summary")}
 STALE_DAYS = 90
@@ -56,15 +59,17 @@ def check_one(feed, get, now):
         if response.status_code < 500:
             break
     if response is None:
+        return _result("unverified")
+    if response.status_code in (404, 410):
         return _result("down")
-    if response.status_code in (401, 403, 429):
-        return _result("blocked")
     if response.status_code != 200:
-        return _result("down")
+        return _result("unverified")
 
-    entries = feedparser.parse(response.content).entries
+    parsed_feed = feedparser.parse(response.content)
+    entries = parsed_feed.entries
     if not entries:
-        return _result("empty")
+        # No feed format recognised: most likely a block or challenge page served as 200.
+        return _result("empty" if parsed_feed.version else "unverified")
 
     dates, raw = [], []
     for e in entries:
@@ -109,7 +114,7 @@ def render_opml(feeds, status):
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<opml version="2.0">',
              "  <head><title>korean-feeds</title></head>", "  <body>"]
     for key, (name, _) in CATEGORIES.items():
-        group = [f for f in feeds if f["category"] == key and status.get(f["url"], {}).get("state") == "ok"]
+        group = [f for f in feeds if f["category"] == key and status.get(f["url"], {}).get("state") in USABLE]
         if not group:
             continue
         lines.append(f"    <outline text={quoteattr(name)} title={quoteattr(name)}>")
@@ -124,7 +129,11 @@ def render_table(feeds, status, lang):
     i = 0 if lang == "ko" else 1
     head = ("이름", "RSS", "상태", "본문", "비고") if i == 0 else ("Name", "Feed", "Status", "Content", "Notes")
     ok = sum(status.get(f["url"], {}).get("state") == "ok" for f in feeds)
-    out = [f"**{len(feeds)}개 중 {ok}개 정상**" if i == 0 else f"**{ok} of {len(feeds)} feeds working**"]
+    unseen = sum(status.get(f["url"], {}).get("state") == "unverified" for f in feeds)
+    summary = f"{len(feeds)}개 중 {ok}개 정상" if i == 0 else f"{ok} of {len(feeds)} feeds working"
+    if unseen:
+        summary += f", {unseen}개 자동 확인 불가" if i == 0 else f", {unseen} unverified"
+    out = [f"**{summary}**"]
     for key, names in CATEGORIES.items():
         group = [f for f in feeds if f["category"] == key]
         if not group:
@@ -205,7 +214,7 @@ def main(argv=None):
         bad = 0
         for f, seen in zip(new, _probe(new)):
             print(f"{seen['state']:8} {f['name']} {f['url']}")
-            bad += seen["state"] != "ok"
+            bad += seen["state"] not in USABLE
         print(f"{len(new)} new feeds, {bad} failing")
         return 1 if bad else 0
 

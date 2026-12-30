@@ -63,15 +63,24 @@ def test_date_without_timezone_is_flagged():
     assert observe(Res(200, rss(naive)))["flags"] == ["no_timezone"]
 
 
-def test_403_is_blocked_and_empty_feed_is_empty():
-    assert observe(Res(403))["state"] == "blocked"
+def test_empty_and_missing_feeds_are_failures():
     assert observe(Res(200, rss()))["state"] == "empty"
     assert observe(Res(404))["state"] == "down"
+    assert observe(Res(410))["state"] == "down"
+
+
+def test_refused_or_unreachable_is_unverified_not_failed():
+    for code in (401, 403, 429, 500, 503):
+        assert observe(Res(code), Res(code))["state"] == "unverified", code
+    assert observe(TimeoutError(), TimeoutError())["state"] == "unverified"
+
+
+def test_challenge_page_instead_of_feed_is_unverified():
+    assert observe(Res(200, b"<html><body>checking your browser</body></html>"))["state"] == "unverified"
 
 
 def test_network_error_is_retried_once():
     assert observe(TimeoutError(), Res(200, rss(rfc(1))))["state"] == "ok"
-    assert observe(TimeoutError(), TimeoutError())["state"] == "down"
 
 
 def step(prev, state, day):
@@ -96,7 +105,7 @@ def test_recovery_is_immediate_and_resets_count():
 
 
 def test_new_feed_takes_first_observation():
-    assert step(None, "blocked", "d1")["state"] == "blocked"
+    assert step(None, "unverified", "d1")["state"] == "unverified"
 
 
 def test_failure_keeps_last_known_kind():
@@ -104,6 +113,7 @@ def test_failure_keeps_last_known_kind():
     assert check.update(s, {"state": "down", "kind": None, "flags": []}, "d2")["kind"] == "full"
 
 
+UNSEEN_STATE = {"state": "unverified", "kind": None, "flags": [], "since": "d", "fails": 0, "fail_date": ""}
 DEAD_STATE = {"state": "down", "kind": None, "flags": [], "since": "d", "fails": 3, "fail_date": "d"}
 OK_STATE = {"state": "ok", "kind": "full", "flags": [], "since": "d", "fails": 0, "fail_date": ""}
 OTHER = {**FEED, "name": "죽은", "url": "https://b.example/rss"}
@@ -147,13 +157,28 @@ def test_empty_section_is_filled():
 
 def test_change_between_two_bad_states_also_needs_three_days():
     s = step(None, "stale", "d1")
-    s = step(s, "blocked", "d2")
-    s = step(s, "blocked", "d3")
+    s = step(s, "unverified", "d2")
+    s = step(s, "unverified", "d3")
     assert s["state"] == "stale"
-    s = step(s, "blocked", "d4")
-    assert (s["state"], s["since"], s["fails"]) == ("blocked", "d4", 0)
+    s = step(s, "unverified", "d4")
+    assert (s["state"], s["since"], s["fails"]) == ("unverified", "d4", 0)
 
 
 def test_unchanged_bad_state_leaves_record_untouched():
     s = step(None, "stale", "d1")
     assert step(s, "stale", "d2") == s
+
+
+def test_unverified_feed_stays_in_opml():
+    xml = check.render_opml([FEED, OTHER], {FEED["url"]: UNSEEN_STATE, OTHER["url"]: DEAD_STATE})
+    assert [o.get("xmlUrl") for o in ET.fromstring(xml).iter("outline") if o.get("xmlUrl")] == [FEED["url"]]
+
+
+def test_new_feed_that_cannot_be_reached_passes_pr_check(tmp_path, monkeypatch, capsys):
+    (tmp_path / "feeds.yaml").write_text(
+        "- {name: a, url: 'https://a.example/rss', site: 'https://a.example', category: tech}\n", encoding="utf-8")
+    (tmp_path / "old.yaml").write_text("[]", encoding="utf-8")
+    monkeypatch.setattr(check, "ROOT", tmp_path)
+    for code, expected in ((403, 0), (404, 1)):
+        monkeypatch.setattr(check.requests, "get", lambda url, code=code, **kw: Res(code))
+        assert check.main(["--new-since", str(tmp_path / "old.yaml")]) == expected

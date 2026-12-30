@@ -8,14 +8,14 @@ Korean sites drop or freeze their feeds without notice. Every feed here is reque
 
 ## Use it
 
-Import [`feeds.opml`](feeds.opml) into your reader. It holds only working (✅) feeds. For programs, read [`feeds.yaml`](feeds.yaml) and [`status.json`](status.json) (keyed by feed URL).
+Import [`feeds.opml`](feeds.opml) into your reader. It holds working (✅) and unverified (🌏) feeds. For programs, read [`feeds.yaml`](feeds.yaml) and [`status.json`](status.json) (keyed by feed URL).
 
 ## Legend
 
-- **Status**: ✅ working · 💤 newest post older than 90 days · 🚫 blocked (401/403/429) · ∅ empty · ❌ unreachable. A feed must fail on 3 different days before its status gets worse.
+- **Status**: ✅ working · 💤 newest post older than 90 days · ∅ empty · ❌ gone (404/410) · 🌏 unverified. A feed must fail on 3 different days before its status gets worse.
 - **Content**: `full text` when the median item has 1,000 characters or more, otherwise `summary`.
 - **Notes**: `no dates` / `no timezone` mean you should not trust the feed's dates as-is. A missing timezone usually means Korea time (UTC+9).
-- Checks run on GitHub Actions, outside Korea. A feed may work from Korea and still fail here.
+- Checks run on GitHub Actions, outside Korea. A refused connection, timeout or server error is not counted as a failure, because the feed may work from Korea; it shows as 🌏. A dead feed can therefore stay 🌏.
 
 ## Feeds
 
