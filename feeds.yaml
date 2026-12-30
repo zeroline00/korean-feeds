@@ -340,3 +340,7 @@
   url: https://news.seoul.go.kr/gov/feed
   site: https://news.seoul.go.kr/gov/
   category: public
+- name: 시험용 깨진 피드
+  url: https://example.com/nope.xml
+  site: https://example.com
+  category: tech
