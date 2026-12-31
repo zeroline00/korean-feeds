@@ -73,14 +73,14 @@
 |---|---|---|---|---|
 | [연합뉴스](https://www.yna.co.kr) | [RSS](https://www.yna.co.kr/rss/news.xml) | ✅ | 요약 |  |
 | [연합뉴스TV](https://www.yonhapnewstv.co.kr) | [RSS](https://www.yonhapnewstv.co.kr/browse/feed/) | ✅ | 요약 |  |
-| [뉴시스 속보](https://www.newsis.com) | [RSS](https://www.newsis.com/RSS/sokbo.xml) | ✅ | 요약 |  |
+| [뉴시스 속보](https://www.newsis.com) | [RSS](https://www.newsis.com/RSS/sokbo.xml) | ✅ | 전문 |  |
 | [SBS 뉴스](https://news.sbs.co.kr) | [RSS](https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER) | ✅ | 전문 |  |
 | [JTBC 속보](https://news.jtbc.co.kr) | [RSS](https://news-ex.jtbc.co.kr/v1/get/rss/newsflesh) | ✅ | 요약 |  |
 | [조선일보](https://www.chosun.com) | [RSS](https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml) | ✅ | 요약 |  |
 | [동아일보](https://www.donga.com) | [RSS](https://rss.donga.com/total.xml) | ✅ | 요약 |  |
 | [경향신문](https://www.khan.co.kr) | [RSS](https://www.khan.co.kr/rss/rssdata/total_news.xml) | ✅ | 요약 |  |
 | [한겨레](https://www.hani.co.kr) | [RSS](https://www.hani.co.kr/rss/) | ✅ | 요약 | 날짜 없음 |
-| [오마이뉴스](https://www.ohmynews.com) | [RSS](https://rss.ohmynews.com/rss/ohmynews.xml) | ✅ | 요약 |  |
+| [오마이뉴스](https://www.ohmynews.com) | [RSS](https://rss.ohmynews.com/rss/ohmynews.xml) | ✅ | 전문 |  |
 | [프레시안](https://www.pressian.com) | [RSS](https://www.pressian.com/api/v3/site/rss/news) | ✅ | 요약 | 시간대 없음 |
 | [노컷뉴스](https://www.nocutnews.co.kr) | [RSS](https://rss.nocutnews.co.kr/nocutnews.xml) | ✅ | 전문 |  |
 | [BBC 코리아](https://www.bbc.com/korean) | [RSS](https://feeds.bbci.co.uk/korean/rss.xml) | ✅ | 요약 |  |
@@ -101,7 +101,7 @@
 | [이데일리](https://www.edaily.co.kr) | [RSS](https://rss.edaily.co.kr/edaily_news.xml) | ✅ | 요약 |  |
 | [아시아경제](https://www.asiae.co.kr) | [RSS](https://www.asiae.co.kr/rss/all.htm) | ✅ | 요약 |  |
 | [파이낸셜뉴스](https://www.fnnews.com) | [RSS](https://www.fnnews.com/rss/r20/fn_realnews_all.xml) | ✅ | 요약 | 날짜 없음 |
-| [SBS 경제](https://news.sbs.co.kr) | [RSS](https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=02&plink=RSSREADER) | ✅ | 요약 |  |
+| [SBS 경제](https://news.sbs.co.kr) | [RSS](https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=02&plink=RSSREADER) | ✅ | 전문 |  |
 
 ### 전자기기
 
@@ -142,7 +142,7 @@
 | [한국은행 보도자료](https://www.bok.or.kr) | [RSS](https://www.bok.or.kr/portal/bbs/P0000559/news.rss) | ✅ | 요약 |  |
 | [한국은행 블로그](https://www.bok.or.kr) | [RSS](https://www.bok.or.kr/portal/bbs/B0000347/news.rss) | ✅ | 전문 |  |
 | [KISA 보호나라 보안공지](https://www.boho.or.kr) | [RSS](https://www.boho.or.kr/kr/rss.do?bbsId=B0000133) | ✅ | 요약 | 시간대 없음 |
-| [서울시 행정](https://news.seoul.go.kr/gov/) | [RSS](https://news.seoul.go.kr/gov/feed) | ✅ | 전문 | 시간대 없음 |
+| [서울시 행정](https://news.seoul.go.kr/gov/) | [RSS](https://news.seoul.go.kr/gov/feed) | ✅ | 요약 | 시간대 없음 |
 <!-- feeds:end -->
 
 안 쓰는 피드와 이유는 [`dead.yaml`](dead.yaml) 에 있습니다.

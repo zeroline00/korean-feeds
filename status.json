@@ -131,8 +131,8 @@
    "state": "ok"
   },
   "https://medium.com/feed/myrealtrip-product": {
-   "fail_date": "2026-12-30",
-   "fails": 1,
+   "fail_date": "2026-12-31",
+   "fails": 2,
    "flags": [],
    "kind": "full",
    "since": "2026-12-30",
@@ -163,16 +163,16 @@
    "state": "ok"
   },
   "https://meetup.nhncloud.com/rss": {
-   "fail_date": "",
-   "fails": 0,
+   "fail_date": "2026-12-31",
+   "fails": 1,
    "flags": [],
    "kind": "full",
    "since": "2026-12-30",
    "state": "ok"
   },
   "https://news-ex.jtbc.co.kr/v1/get/rss/newsflesh": {
-   "fail_date": "",
-   "fails": 0,
+   "fail_date": "2026-12-31",
+   "fails": 1,
    "flags": [],
    "kind": "summary",
    "since": "2026-12-30",
@@ -208,7 +208,7 @@
    "fail_date": "",
    "fails": 0,
    "flags": [],
-   "kind": "summary",
+   "kind": "full",
    "since": "2026-12-30",
    "state": "ok"
   },
@@ -226,13 +226,13 @@
    "flags": [
     "no_timezone"
    ],
-   "kind": "full",
+   "kind": "summary",
    "since": "2026-12-30",
    "state": "ok"
   },
   "https://news.skhynix.co.kr/feed/": {
-   "fail_date": "2026-12-30",
-   "fails": 1,
+   "fail_date": "",
+   "fails": 0,
    "flags": [],
    "kind": "summary",
    "since": "2026-12-30",
@@ -247,8 +247,8 @@
    "state": "ok"
   },
   "https://rss.donga.com/total.xml": {
-   "fail_date": "",
-   "fails": 0,
+   "fail_date": "2026-12-31",
+   "fails": 1,
    "flags": [],
    "kind": "summary",
    "since": "2026-12-30",
@@ -263,8 +263,8 @@
    "state": "ok"
   },
   "https://rss.etnews.com/Section901.xml": {
-   "fail_date": "",
-   "fails": 0,
+   "fail_date": "2026-12-31",
+   "fails": 1,
    "flags": [],
    "kind": "summary",
    "since": "2026-12-30",
@@ -290,7 +290,7 @@
    "fail_date": "",
    "fails": 0,
    "flags": [],
-   "kind": "summary",
+   "kind": "full",
    "since": "2026-12-30",
    "state": "ok"
   },
@@ -311,8 +311,8 @@
    "state": "stale"
   },
   "https://tech.kakao.com/feed/": {
-   "fail_date": "",
-   "fails": 0,
+   "fail_date": "2026-12-31",
+   "fails": 1,
    "flags": [],
    "kind": "summary",
    "since": "2026-12-30",
@@ -335,8 +335,8 @@
    "state": "ok"
   },
   "https://tech.ktcloud.com/rss": {
-   "fail_date": "",
-   "fails": 0,
+   "fail_date": "2026-12-31",
+   "fails": 1,
    "flags": [],
    "kind": "full",
    "since": "2026-12-30",
@@ -367,8 +367,8 @@
    "state": "ok"
   },
   "https://techblog.woowahan.com/feed/": {
-   "fail_date": "2026-12-30",
-   "fails": 1,
+   "fail_date": "2026-12-31",
+   "fails": 2,
    "flags": [],
    "kind": "full",
    "since": "2026-12-30",
@@ -417,8 +417,8 @@
    "state": "ok"
   },
   "https://www.asiae.co.kr/rss/all.htm": {
-   "fail_date": "2026-12-30",
-   "fails": 1,
+   "fail_date": "",
+   "fails": 0,
    "flags": [],
    "kind": "summary",
    "since": "2026-12-30",
@@ -517,24 +517,24 @@
    "state": "ok"
   },
   "https://www.hankyung.com/feed/economy": {
-   "fail_date": "",
-   "fails": 0,
+   "fail_date": "2026-12-31",
+   "fails": 1,
    "flags": [],
    "kind": "summary",
    "since": "2026-12-30",
    "state": "ok"
   },
   "https://www.hankyung.com/feed/finance": {
-   "fail_date": "",
-   "fails": 0,
+   "fail_date": "2026-12-31",
+   "fails": 1,
    "flags": [],
    "kind": "summary",
    "since": "2026-12-30",
    "state": "ok"
   },
   "https://www.hankyung.com/feed/it": {
-   "fail_date": "",
-   "fails": 0,
+   "fail_date": "2026-12-31",
+   "fails": 1,
    "flags": [],
    "kind": "summary",
    "since": "2026-12-30",
@@ -567,8 +567,8 @@
    "state": "ok"
   },
   "https://www.mfds.go.kr/www/rss/brd.do?brdId=ntc0021": {
-   "fail_date": "",
-   "fails": 0,
+   "fail_date": "2026-12-31",
+   "fails": 1,
    "flags": [],
    "kind": "summary",
    "since": "2026-12-30",
@@ -591,8 +591,8 @@
    "state": "ok"
   },
   "https://www.mods.go.kr/board.es?mid=a10301010000&bid=a103010100&act=rss": {
-   "fail_date": "",
-   "fails": 0,
+   "fail_date": "2026-12-31",
+   "fails": 1,
    "flags": [
     "no_timezone"
    ],
@@ -601,8 +601,8 @@
    "state": "ok"
   },
   "https://www.moef.go.kr/com/detailRssTagService.do?bbsId=MOSFBBS_000000000028": {
-   "fail_date": "",
-   "fails": 0,
+   "fail_date": "2026-12-31",
+   "fails": 1,
    "flags": [
     "no_timezone"
    ],
@@ -611,16 +611,16 @@
    "state": "ok"
   },
   "https://www.mohw.go.kr/rss/board.es?mid=a10503000000&bid=0027": {
-   "fail_date": "",
-   "fails": 0,
+   "fail_date": "2026-12-31",
+   "fails": 1,
    "flags": [],
    "kind": "full",
    "since": "2026-12-30",
    "state": "ok"
   },
   "https://www.molit.go.kr/dev/board/board_rss.jsp?rss_id=NEWS": {
-   "fail_date": "",
-   "fails": 0,
+   "fail_date": "2026-12-31",
+   "fails": 1,
    "flags": [],
    "kind": "summary",
    "since": "2026-12-30",
@@ -637,8 +637,8 @@
    "state": "ok"
   },
   "https://www.msit.go.kr/user/rss/rss.do?bbsSeqNo=94": {
-   "fail_date": "",
-   "fails": 0,
+   "fail_date": "2026-12-31",
+   "fails": 1,
    "flags": [
     "no_timezone"
    ],
@@ -650,7 +650,7 @@
    "fail_date": "",
    "fails": 0,
    "flags": [],
-   "kind": "summary",
+   "kind": "full",
    "since": "2026-12-30",
    "state": "ok"
   },
@@ -697,8 +697,8 @@
    "state": "ok"
   },
   "https://yozm.wishket.com/magazine/feed/": {
-   "fail_date": "2026-12-30",
-   "fails": 1,
+   "fail_date": "",
+   "fails": 0,
    "flags": [
     "no_date"
    ],

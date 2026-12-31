@@ -71,14 +71,14 @@ Import [`feeds.opml`](feeds.opml) into your reader. It holds working (✅) and u
 |---|---|---|---|---|
 | [연합뉴스](https://www.yna.co.kr) | [RSS](https://www.yna.co.kr/rss/news.xml) | ✅ | summary |  |
 | [연합뉴스TV](https://www.yonhapnewstv.co.kr) | [RSS](https://www.yonhapnewstv.co.kr/browse/feed/) | ✅ | summary |  |
-| [뉴시스 속보](https://www.newsis.com) | [RSS](https://www.newsis.com/RSS/sokbo.xml) | ✅ | summary |  |
+| [뉴시스 속보](https://www.newsis.com) | [RSS](https://www.newsis.com/RSS/sokbo.xml) | ✅ | full text |  |
 | [SBS 뉴스](https://news.sbs.co.kr) | [RSS](https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER) | ✅ | full text |  |
 | [JTBC 속보](https://news.jtbc.co.kr) | [RSS](https://news-ex.jtbc.co.kr/v1/get/rss/newsflesh) | ✅ | summary |  |
 | [조선일보](https://www.chosun.com) | [RSS](https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml) | ✅ | summary |  |
 | [동아일보](https://www.donga.com) | [RSS](https://rss.donga.com/total.xml) | ✅ | summary |  |
 | [경향신문](https://www.khan.co.kr) | [RSS](https://www.khan.co.kr/rss/rssdata/total_news.xml) | ✅ | summary |  |
 | [한겨레](https://www.hani.co.kr) | [RSS](https://www.hani.co.kr/rss/) | ✅ | summary | no dates |
-| [오마이뉴스](https://www.ohmynews.com) | [RSS](https://rss.ohmynews.com/rss/ohmynews.xml) | ✅ | summary |  |
+| [오마이뉴스](https://www.ohmynews.com) | [RSS](https://rss.ohmynews.com/rss/ohmynews.xml) | ✅ | full text |  |
 | [프레시안](https://www.pressian.com) | [RSS](https://www.pressian.com/api/v3/site/rss/news) | ✅ | summary | no timezone |
 | [노컷뉴스](https://www.nocutnews.co.kr) | [RSS](https://rss.nocutnews.co.kr/nocutnews.xml) | ✅ | full text |  |
 | [BBC 코리아](https://www.bbc.com/korean) | [RSS](https://feeds.bbci.co.uk/korean/rss.xml) | ✅ | summary |  |
@@ -99,7 +99,7 @@ Import [`feeds.opml`](feeds.opml) into your reader. It holds working (✅) and u
 | [이데일리](https://www.edaily.co.kr) | [RSS](https://rss.edaily.co.kr/edaily_news.xml) | ✅ | summary |  |
 | [아시아경제](https://www.asiae.co.kr) | [RSS](https://www.asiae.co.kr/rss/all.htm) | ✅ | summary |  |
 | [파이낸셜뉴스](https://www.fnnews.com) | [RSS](https://www.fnnews.com/rss/r20/fn_realnews_all.xml) | ✅ | summary | no dates |
-| [SBS 경제](https://news.sbs.co.kr) | [RSS](https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=02&plink=RSSREADER) | ✅ | summary |  |
+| [SBS 경제](https://news.sbs.co.kr) | [RSS](https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=02&plink=RSSREADER) | ✅ | full text |  |
 
 ### Gadgets
 
@@ -140,7 +140,7 @@ Import [`feeds.opml`](feeds.opml) into your reader. It holds working (✅) and u
 | [한국은행 보도자료](https://www.bok.or.kr) | [RSS](https://www.bok.or.kr/portal/bbs/P0000559/news.rss) | ✅ | summary |  |
 | [한국은행 블로그](https://www.bok.or.kr) | [RSS](https://www.bok.or.kr/portal/bbs/B0000347/news.rss) | ✅ | full text |  |
 | [KISA 보호나라 보안공지](https://www.boho.or.kr) | [RSS](https://www.boho.or.kr/kr/rss.do?bbsId=B0000133) | ✅ | summary | no timezone |
-| [서울시 행정](https://news.seoul.go.kr/gov/) | [RSS](https://news.seoul.go.kr/gov/feed) | ✅ | full text | no timezone |
+| [서울시 행정](https://news.seoul.go.kr/gov/) | [RSS](https://news.seoul.go.kr/gov/feed) | ✅ | summary | no timezone |
 <!-- feeds:end -->
 
 Feeds left out, with reasons (in Korean): [`dead.yaml`](dead.yaml).
