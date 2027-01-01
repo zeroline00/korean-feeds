@@ -22,7 +22,7 @@
 ## 목록
 
 <!-- feeds:start -->
-**85개 중 81개 정상**
+**85개 중 80개 정상, 1개 자동 확인 불가**
 
 ### 기술
 
@@ -30,7 +30,7 @@
 |---|---|---|---|---|
 | [GeekNews](https://news.hada.io) | [RSS](https://news.hada.io/rss/news) | ✅ | 요약 |  |
 | [요즘IT](https://yozm.wishket.com/magazine/) | [RSS](https://yozm.wishket.com/magazine/feed/) | ✅ | 요약 | 날짜 없음, 국내에서는 되지만 GitHub Actions 에서 실패 |
-| [우아한형제들](https://techblog.woowahan.com) | [RSS](https://techblog.woowahan.com/feed/) | ✅ | 전문 | 국내에서는 되지만 GitHub Actions 에서 실패 |
+| [우아한형제들](https://techblog.woowahan.com) | [RSS](https://techblog.woowahan.com/feed/) | 🌏 자동 확인 불가 | 전문 | 국내에서는 되지만 GitHub Actions 에서 실패 |
 | [토스](https://toss.tech) | [RSS](https://toss.tech/rss.xml) | ✅ | 전문 |  |
 | [네이버 D2](https://d2.naver.com) | [RSS](https://d2.naver.com/d2.atom) | ✅ | 전문 |  |
 | [카카오](https://tech.kakao.com) | [RSS](https://tech.kakao.com/feed/) | ✅ | 요약 |  |
@@ -54,7 +54,7 @@
 | [요기요](https://techblog.yogiyo.co.kr) | [RSS](https://techblog.yogiyo.co.kr/feed) | ✅ | 전문 |  |
 | [올리브영](https://oliveyoung.tech) | [RSS](https://oliveyoung.tech/rss.xml) | ✅ | 요약 |  |
 | [CJ온스타일](https://medium.com/cj-onstyle) | [RSS](https://medium.com/feed/cj-onstyle) | ✅ | 전문 |  |
-| [마이리얼트립](https://medium.com/myrealtrip-product) | [RSS](https://medium.com/feed/myrealtrip-product) | 🚫 차단 | 전문 |  |
+| [마이리얼트립](https://medium.com/myrealtrip-product) | [RSS](https://medium.com/feed/myrealtrip-product) | 💤 갱신 멈춤 | 전문 |  |
 | [44BITS](https://www.44bits.io) | [RSS](https://www.44bits.io/ko/feed/all) | 💤 갱신 멈춤 | 요약 |  |
 | [파이토치 한국 사용자 모임](https://discuss.pytorch.kr) | [RSS](https://discuss.pytorch.kr/c/news/14.rss) | ✅ | 전문 |  |
 | [구글 코리아 블로그](https://blog.google/intl/ko-kr/) | [RSS](https://blog.google/intl/ko-kr/rss/) | ✅ | 요약 |  |
@@ -82,7 +82,7 @@
 | [한겨레](https://www.hani.co.kr) | [RSS](https://www.hani.co.kr/rss/) | ✅ | 요약 | 날짜 없음 |
 | [오마이뉴스](https://www.ohmynews.com) | [RSS](https://rss.ohmynews.com/rss/ohmynews.xml) | ✅ | 전문 |  |
 | [프레시안](https://www.pressian.com) | [RSS](https://www.pressian.com/api/v3/site/rss/news) | ✅ | 요약 | 시간대 없음 |
-| [노컷뉴스](https://www.nocutnews.co.kr) | [RSS](https://rss.nocutnews.co.kr/nocutnews.xml) | ✅ | 전문 |  |
+| [노컷뉴스](https://www.nocutnews.co.kr) | [RSS](https://rss.nocutnews.co.kr/nocutnews.xml) | ✅ | 요약 |  |
 | [BBC 코리아](https://www.bbc.com/korean) | [RSS](https://feeds.bbci.co.uk/korean/rss.xml) | ✅ | 요약 |  |
 
 ### 경제
@@ -96,7 +96,7 @@
 | [매일경제](https://www.mk.co.kr) | [RSS](https://www.mk.co.kr/rss/30000001/) | ✅ | 요약 |  |
 | [매일경제 경제](https://www.mk.co.kr/news/economy/) | [RSS](https://www.mk.co.kr/rss/40300001/) | ✅ | 요약 |  |
 | [서울경제](https://www.sedaily.com) | [RSS](https://www.sedaily.com/RSS/Economy) | ✅ | 요약 |  |
-| [조선비즈](https://biz.chosun.com) | [RSS](https://biz.chosun.com/arc/outboundfeeds/rss/?outputType=xml) | ✅ | 전문 | 일본어 기사 섞임 |
+| [조선비즈](https://biz.chosun.com) | [RSS](https://biz.chosun.com/arc/outboundfeeds/rss/?outputType=xml) | ✅ | 요약 | 일본어 기사 섞임 |
 | [머니투데이](https://www.mt.co.kr) | [RSS](https://rss.mt.co.kr/mt_news.xml) | ✅ | 요약 |  |
 | [이데일리](https://www.edaily.co.kr) | [RSS](https://rss.edaily.co.kr/edaily_news.xml) | ✅ | 요약 |  |
 | [아시아경제](https://www.asiae.co.kr) | [RSS](https://www.asiae.co.kr/rss/all.htm) | ✅ | 요약 |  |

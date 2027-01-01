@@ -20,7 +20,7 @@ Import [`feeds.opml`](feeds.opml) into your reader. It holds working (✅) and u
 ## Feeds
 
 <!-- feeds:start -->
-**81 of 85 feeds working**
+**80 of 85 feeds working, 1 unverified**
 
 ### Tech
 
@@ -28,7 +28,7 @@ Import [`feeds.opml`](feeds.opml) into your reader. It holds working (✅) and u
 |---|---|---|---|---|
 | [GeekNews](https://news.hada.io) | [RSS](https://news.hada.io/rss/news) | ✅ | summary |  |
 | [요즘IT](https://yozm.wishket.com/magazine/) | [RSS](https://yozm.wishket.com/magazine/feed/) | ✅ | summary | no dates |
-| [우아한형제들](https://techblog.woowahan.com) | [RSS](https://techblog.woowahan.com/feed/) | ✅ | full text |  |
+| [우아한형제들](https://techblog.woowahan.com) | [RSS](https://techblog.woowahan.com/feed/) | 🌏 unverified | full text |  |
 | [토스](https://toss.tech) | [RSS](https://toss.tech/rss.xml) | ✅ | full text |  |
 | [네이버 D2](https://d2.naver.com) | [RSS](https://d2.naver.com/d2.atom) | ✅ | full text |  |
 | [카카오](https://tech.kakao.com) | [RSS](https://tech.kakao.com/feed/) | ✅ | summary |  |
@@ -52,7 +52,7 @@ Import [`feeds.opml`](feeds.opml) into your reader. It holds working (✅) and u
 | [요기요](https://techblog.yogiyo.co.kr) | [RSS](https://techblog.yogiyo.co.kr/feed) | ✅ | full text |  |
 | [올리브영](https://oliveyoung.tech) | [RSS](https://oliveyoung.tech/rss.xml) | ✅ | summary |  |
 | [CJ온스타일](https://medium.com/cj-onstyle) | [RSS](https://medium.com/feed/cj-onstyle) | ✅ | full text |  |
-| [마이리얼트립](https://medium.com/myrealtrip-product) | [RSS](https://medium.com/feed/myrealtrip-product) | 🚫 blocked | full text |  |
+| [마이리얼트립](https://medium.com/myrealtrip-product) | [RSS](https://medium.com/feed/myrealtrip-product) | 💤 stale | full text |  |
 | [44BITS](https://www.44bits.io) | [RSS](https://www.44bits.io/ko/feed/all) | 💤 stale | summary |  |
 | [파이토치 한국 사용자 모임](https://discuss.pytorch.kr) | [RSS](https://discuss.pytorch.kr/c/news/14.rss) | ✅ | full text |  |
 | [구글 코리아 블로그](https://blog.google/intl/ko-kr/) | [RSS](https://blog.google/intl/ko-kr/rss/) | ✅ | summary |  |
@@ -80,7 +80,7 @@ Import [`feeds.opml`](feeds.opml) into your reader. It holds working (✅) and u
 | [한겨레](https://www.hani.co.kr) | [RSS](https://www.hani.co.kr/rss/) | ✅ | summary | no dates |
 | [오마이뉴스](https://www.ohmynews.com) | [RSS](https://rss.ohmynews.com/rss/ohmynews.xml) | ✅ | full text |  |
 | [프레시안](https://www.pressian.com) | [RSS](https://www.pressian.com/api/v3/site/rss/news) | ✅ | summary | no timezone |
-| [노컷뉴스](https://www.nocutnews.co.kr) | [RSS](https://rss.nocutnews.co.kr/nocutnews.xml) | ✅ | full text |  |
+| [노컷뉴스](https://www.nocutnews.co.kr) | [RSS](https://rss.nocutnews.co.kr/nocutnews.xml) | ✅ | summary |  |
 | [BBC 코리아](https://www.bbc.com/korean) | [RSS](https://feeds.bbci.co.uk/korean/rss.xml) | ✅ | summary |  |
 
 ### Economy
@@ -94,7 +94,7 @@ Import [`feeds.opml`](feeds.opml) into your reader. It holds working (✅) and u
 | [매일경제](https://www.mk.co.kr) | [RSS](https://www.mk.co.kr/rss/30000001/) | ✅ | summary |  |
 | [매일경제 경제](https://www.mk.co.kr/news/economy/) | [RSS](https://www.mk.co.kr/rss/40300001/) | ✅ | summary |  |
 | [서울경제](https://www.sedaily.com) | [RSS](https://www.sedaily.com/RSS/Economy) | ✅ | summary |  |
-| [조선비즈](https://biz.chosun.com) | [RSS](https://biz.chosun.com/arc/outboundfeeds/rss/?outputType=xml) | ✅ | full text |  |
+| [조선비즈](https://biz.chosun.com) | [RSS](https://biz.chosun.com/arc/outboundfeeds/rss/?outputType=xml) | ✅ | summary |  |
 | [머니투데이](https://www.mt.co.kr) | [RSS](https://rss.mt.co.kr/mt_news.xml) | ✅ | summary |  |
 | [이데일리](https://www.edaily.co.kr) | [RSS](https://rss.edaily.co.kr/edaily_news.xml) | ✅ | summary |  |
 | [아시아경제](https://www.asiae.co.kr) | [RSS](https://www.asiae.co.kr/rss/all.htm) | ✅ | summary |  |
